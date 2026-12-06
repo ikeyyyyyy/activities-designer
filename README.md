@@ -4,6 +4,10 @@
 
 面向英语教师、二语教学（ESL/EAL）教师与教研员。不需要 API Key，不需要后端，打开网页就能用；所有文件解析都在浏览器本地完成。
 
+**在线演示**：<https://ikeyyyyyy.github.io/activities-designer/>　|　**仓库**：<https://github.com/ikeyyyyyy/activities-designer>
+
+[![Deploy to GitHub Pages](https://github.com/ikeyyyyyy/activities-designer/actions/workflows/deploy.yml/badge.svg)](https://github.com/ikeyyyyyy/activities-designer/actions/workflows/deploy.yml)
+
 ![首页：上传章节、核对文本、设定课堂](docs/screenshot-home.png)
 
 ---
@@ -89,7 +93,7 @@
 
 ```bash
 # 1. 获取代码
-git clone <your-repo-url> critical-thinking-designer
+git clone https://github.com/ikeyyyyyy/activities-designer.git critical-thinking-designer
 cd critical-thinking-designer
 
 # 2. 安装依赖（约 1–2 分钟）
@@ -258,9 +262,9 @@ git push -u origin main
 4. 在 **Actions** 页看 `Deploy to GitHub Pages` 是否成功；成功后地址为
    `https://<your-name>.github.io/<repo>/`。
 
-> 本仓库在本机完成并通过构建/测试，但**没有推送到任何远端**（执行环境无 GitHub 凭据）。上面的步骤可直接复现；请把 README 顶部的演示链接替换为你的实际地址。
+> 本仓库已按上述流程实际部署并通过验收：Actions 中 `build`（`npm ci` → `npm test`（21 个用例）→ `npm run build`）与 `deploy` 两步均为通过状态。
 >
-> 在线演示：待部署（`https://<your-name>.github.io/<repo>/`）。
+> 在线演示：<https://ikeyyyyyy.github.io/activities-designer/>
 
 ## 可选：接入自己的 LLM
 
